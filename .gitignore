@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+logs/
+openvla-oft/logs/
+experiments/logs/
+run/
+wandb/
+
